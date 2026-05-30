@@ -1,15 +1,15 @@
-<a href="https://github.com/MohammedPawaz">
+<a href="https://github.com/pawaz123">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Mohammed%20Pawaz&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Engineering%20Graduate%20%7C%20Builder%20%7C%20Maker%20%7C%20IoT%20Enthusiast&descAlignY=62&descSize=16" />
 </a>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Pawaz+%F0%9F%91%8B;Software+Engineer+%7C+Hardware+Builder+%7C+3D+Printer;Turning+Ideas+Into+Real+Products;IoT+%2B+Web+%2B+3D+Printing+%3D+My+Playground)](https://github.com/MohammedPawaz)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Pawaz+%F0%9F%91%8B;Software+Engineer+%7C+Hardware+Builder+%7C+3D+Printer;Turning+Ideas+Into+Real+Products;IoT+%2B+Web+%2B+3D+Printing+%3D+My+Playground)](https://github.com/pawaz123)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=MohammedPawaz&style=flat-square&color=70a5fd&label=Profile+Views)](https://github.com/MohammedPawaz)
+[![Profile Views](https://komarev.com/ghpvc/?username=pawaz123&style=flat-square&color=70a5fd&label=Profile+Views)](https://github.com/pawaz123)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed%20Pawaz-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-pawaz)
 [![Email](https://img.shields.io/badge/Email-pawazpawaz18%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pawazpawaz18@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-MohammedPawaz-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MohammedPawaz)
+[![GitHub](https://img.shields.io/badge/GitHub-pawaz123-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/pawaz123)
 
 </div>
 
@@ -101,11 +101,11 @@ print(me.motto())
 
 <div align="center">
 
-<a href="https://github.com/MohammedPawaz">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=MohammedPawaz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
+<a href="https://github.com/pawaz123">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=pawaz123&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
 </a>
-<a href="https://github.com/MohammedPawaz">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammedPawaz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+<a href="https://github.com/pawaz123">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pawaz123&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
 </a>
 
 </div>
@@ -116,7 +116,7 @@ print(me.motto())
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=MohammedPawaz&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://github.com/MohammedPawaz)
+[![GitHub Streak](https://streak-stats.demolab.com?user=pawaz123&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://github.com/pawaz123)
 
 </div>
 
@@ -126,7 +126,7 @@ print(me.motto())
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MohammedPawaz&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/MohammedPawaz)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=pawaz123&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/pawaz123)
 
 </div>
 
@@ -136,7 +136,7 @@ print(me.motto())
 
 <div align="center">
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=MohammedPawaz&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/MohammedPawaz)
+[![Trophies](https://github-profile-trophy.vercel.app/?username=pawaz123&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/pawaz123)
 
 </div>
 
@@ -179,11 +179,11 @@ print(me.motto())
 
 | Project | Stack | Highlights |
 |:--------|:------|:-----------|
-| [**NFC Pulse**](https://github.com/MohammedPawaz) 📡 | ESP8266 · MFRC522 · Firebase · OLED | NFC-based attendance & access control system. Real-time card scan logging via Firebase Realtime DB. WiFiManager portal for zero-config deployment. Custom 3D-printed enclosure. |
-| [**Identify — ID Card Maker**](https://github.com/MohammedPawaz) 🪪 | React · TypeScript · Firebase · Tailwind · jsPDF | Multi-tenant SaaS for bulk student ID card generation. A4 grid export, html2canvas PDF rendering, Capacitor.js Android APK. |
-| [**eCommerce Website**](https://github.com/MohammedPawaz) 🛒 | HTML · CSS · JavaScript | Responsive storefront with user-friendly UI and interactive product pages. Clean frontend architecture with mobile-first design. |
-| [**Student Management System**](https://github.com/MohammedPawaz) 🎓 | Python · SQL | Full CRUD student records system. SQL-powered backend for efficient data management and Python application logic. |
-| [**Online Voting System**](https://github.com/MohammedPawaz) 🗳️ | Web · DBMS | Diploma capstone — analyzed voting security risks, voter coercion prevention, and trustworthy online voting architecture. |
+| [**NFC Pulse**](https://github.com/pawaz123) 📡 | ESP8266 · MFRC522 · Firebase · OLED | NFC-based attendance & access control system. Real-time card scan logging via Firebase Realtime DB. WiFiManager portal for zero-config deployment. Custom 3D-printed enclosure. |
+| [**Identify — ID Card Maker**](https://github.com/pawaz123) 🪪 | React · TypeScript · Firebase · Tailwind · jsPDF | Multi-tenant SaaS for bulk student ID card generation. A4 grid export, html2canvas PDF rendering, Capacitor.js Android APK. |
+| [**eCommerce Website**](https://github.com/pawaz123) 🛒 | HTML · CSS · JavaScript | Responsive storefront with user-friendly UI and interactive product pages. Clean frontend architecture with mobile-first design. |
+| [**Student Management System**](https://github.com/pawaz123) 🎓 | Python · SQL | Full CRUD student records system. SQL-powered backend for efficient data management and Python application logic. |
+| [**Online Voting System**](https://github.com/pawaz123) 🗳️ | Web · DBMS | Diploma capstone — analyzed voting security risks, voter coercion prevention, and trustworthy online voting architecture. |
 
 </div>
 
@@ -239,7 +239,7 @@ print(me.motto())
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-pawaz)
 [![Email](https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pawazpawaz18@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MohammedPawaz)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pawaz123)
 
 *"Build it. Print it. Ship it."* 🚀
 
